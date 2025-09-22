@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<title>Bildergalerie</title>
+
+<style>
+  html, body {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+  }
+
+  h1 {
+    text-align: center;
+    margin: 20px 0;
+  }
+
+  /* Grid für die Galerie */
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 Spalten */
+    grid-auto-rows: 200px; /* Basis-Höhe für normale Bilder */
+    gap: 10px;
+    min-height: calc(100vh - 140px);
+    padding: 10px;
+  }
+
+  .gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 6px;
+    transition: transform 0.2s;
+  }
+
+  /* Desktop/Tablet Höhen */
+  .double {
+    grid-row: span 2; /* Bilder 1,2,4,6 doppelt hoch */
+  }
+
+  .quad {
+    grid-row: span 4; /* Bilder 3,5 vierfach hoch */
+  }
+
+  .gallery img:hover {
+    transform: scale(1.05);
+  }
+
+  footer {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+  }
+
+  footer .btn {
+    padding: 5px 20px;
+    font-size: 0.9rem;
+  }
+
+  /* Responsive Anpassungen */
+  @media (max-width: 1200px) {
+    .gallery {
+      grid-auto-rows: 180px;
+    }
+  }
+
+  @media (max-width: 992px) {
+    .gallery {
+      grid-auto-rows: 160px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .gallery {
+      grid-template-columns: 1fr; /* 1 Spalte */
+      grid-auto-rows: 150px;      /* Basis-Höhe für Handys */
+    }
+    /* Auf Handy nur Bild 3 und 5 doppelt hoch */
+    .gallery img.double {
+      grid-row: span 1;
+    }
+    .gallery img.quad {
+      grid-row: span 2;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<div class="gallery">
+  <img src="galeriebild1.jpg" alt="Bild 1" class="double">
+  <img src="galeriebild2.jpg" alt="Bild 2" class="double">
+  <img src="galeriebild3.jpg" alt="Bild 3" class="quad">
+  <img src="galeriebild4.jpg" alt="Bild 4" class="double">
+  <img src="galeriebild5.jpg" alt="Bild 5" class="quad">
+  <img src="galeriebild6.jpg" alt="Bild 6" class="double">
+</div>
+
+<footer>
+    <footer>
+    <a href="index.html" class="btn btn-primary mt-3">Zurreck zur Startseite</a>
+</footer>

@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="script.js" defer></script>
+
+<title>Deine Spende</title>
+
+<style>
+  body {
+    background-color: #f0f8ff;
+    font-family: sans-serif;
+  }
+  
+  .formularhintergrund {
+    border: 8px solid rgb(106,180,209);
+    width: 90%;         /* flexibel auf kleinen Handys */
+    max-width: 700px;   /* für Tablets & größere Bildschirme */
+    padding: 2rem;
+    font-size: 1rem;
+    box-sizing: border-box;
+    background-color: #fff;
+  }
+
+  h2, h5 {
+    font-size: 1.2rem;
+  }
+  .text-danger {
+    font-size: 0.9rem;
+  }
+  @media (min-width: 768px) {
+    .card {
+      width: 70%;
+      min-width: 450px; /* ab Tablet */
+      font-size: 1.1rem;
+    }
+  }
+
+  /* iPads im Hoch- und Querformat */
+  @media (min-width: 768px) and (max-width: 1024px) {
+    .card {
+      font-size: 1.25rem;  /* größere Basis-Schrift */
+      padding: 2.5rem;     /* mehr Abstand */
+    }
+
+    h2 {
+      font-size: 3.0rem;
+    }
+
+    h5 {
+      font-size: 1.8rem;
+    }
+
+    .form-label {
+      font-size: 1.8rem;
+    }
+  }
+</style>
+
+</head>
+<body>
+
+
+<div class="formularplatz d-flex justify-content-center align-items-start py-5">
+
+  <div class="formularhintergrund">
+    <h1 class="titeltext-center mb-4">Deine Spende</h1>
+
+    <form id="spendenForm">
+      <div class="row mb-3">
+        <div class="col-12 col-md-4">
+          <label for="anrede" class="form-label">Anrede</label>
+          <select class="form-select" id="anrede" name="anrede" required>
+            <option value="">Bitte auswählen</option>
+            <option value="Diverse">divers</option>
+            <option value="Herr">Herr</option>
+            <option value="Frau">Frau</option>
+          </select>
+          <div class="text-danger" id="anrede-error" style="display:none;"></div>
+        </div>
+      </div>
+
+    
+      <div class="row mb-3">
+        <div class="col-12 col-md-6">
+          <label for="vorname" class="form-label">Vorname*</label>
+          <input type="text" class="form-control" id="vorname" name="vorname" required>
+          <div class="text-danger" id="vorname-error" style="display:none;"></div>
+        </div>
+        <div class="col-12 col-md-6">
+          <label for="nachname" class="form-label">Nachname*</label>
+          <input type="text" class="form-control" id="nachname" name="nachname" required>
+          <div class="text-danger" id="nachname-error" style="display:none;"></div>
+        </div>
+      </div>
+
+      <!-- Spendenarten -->
+      <h5>Was wollen Sie spenden?*</h5>
+      <div class="row mb-3">
+        <div class="col-12 col-md-6">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" name="Schuhe" id="schuhe">
+            <label class="form-check-label" for="schuhe">Schuhe</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" name="Pullover" id="pullover">
+            <label class="form-check-label" for="pullover">Pullover</label>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" name="Tshirts" id="tshirts">
+            <label class="form-check-label" for="tshirts">Tshirts/Unterhemden</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" name="Handschuhe" id="handschuhe">
+            <label class="form-check-label" for="handschuhe">Handschuhe/Socken</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" name="Sonstiges" id="sonstiges">
+            <label class="form-check-label" for="sonstiges">Sonstiges</label>
+          </div>
+        </div>
+        <div class="text-danger" id="spendenart-error" style="display:none;"></div>
+      </div>
+
+      <!-- Wunschort -->
+      <div class="row mb-3">
+        <div class="col-12 col-md-6">
+          <h5>Wunschort für die Spende angeben*</h5>
+          <select class="form-select" id="spendeland" name="spendeland" required>
+            <option value="">Bitte auswählen</option>
+            <option value="egal">egal</option>
+            <option value="Ghana">Ghana</option>
+            <option value="Ukraine">Ukraine</option>
+            <option value="Gazastreifen">Gazastreifen</option>
+            <option value="Bangladesch">Bangladesch</option>
+          </select>
+          <div class="text-danger" id="spendeland-error" style="display:none;"></div>
+        </div>
+      </div>
+
+      <!-- Abgabeoption -->
+      <h5>Wie wollen Sie spenden?*</h5>
+      <div class="row mb-3">
+        <div class="col-12 col-md-6">
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="abgabe" value="ja" id="abholung">
+            <label class="form-check-label" for="abholung">Spende kostenlos abholen lassen</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="abgabe" value="nein" id="geschaeftsstelle">
+            <label class="form-check-label" for="geschaeftsstelle">Spende an Geschäftsstelle abgeben</label>
+          </div>
+          <div class="text-danger" id="abgabe-error" style="display:none;"></div>
+        </div>
+      </div>
+
+      <!-- Anschrift nur bei Abholung -->
+      <div id="anschrift-container" class="d-none">
+        <h5>Ihre Anschrift für die Abholung:</h5>
+        <div class="row mb-3">
+          <div class="col-12 col-md-6">
+            <label class="form-label">Straße*</label>
+            <input type="text" class="form-control" name="strasse">
+            <div class="text-danger" id="strasse-error" style="display:none;"></div>
+          </div>
+          <div class="col-12 col-md-6">
+            <label class="form-label">Hausnummer*</label>
+            <input type="text" class="form-control" id="hausnummer" name="hausnummer">
+            <div class="text-danger" id="hausnummer-error" style="display:none;"></div>
+          </div>
+        </div>
+        <div class="row mb-3">
+          <div class="col-12 col-md-6">
+            <label class="form-label">Postleitzahl*</label>
+            <input type="text" class="form-control" id="plz-input" name="plz">
+            <div class="text-danger" id="plz-error" style="display:none;"></div>
+          </div>
+          <div class="col-12 col-md-6">
+            <label class="form-label">Ort*</label>
+            <input type="text" class="form-control" id="ortschaft-input" name="ort"> 
+            <div class="text-danger" id="ort-error" style="display:none;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Submit -->
+      <button type="button" class="btn btn-primary w-100" id="spendenKnopf">Spenden!</button>
+    </form>
+  </div>
+
+</div>
+
+</body>
+</html>

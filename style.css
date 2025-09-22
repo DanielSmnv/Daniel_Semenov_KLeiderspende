@@ -1,0 +1,489 @@
+/*ALLGEMEINE FORMATIERUNGEN*/
+
+/*###################################################################################################################################*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+p{
+    font-size:20px;
+    color: black ;
+    font-family: sans-serif;
+
+}
+
+
+a{
+    text-align: center;
+    text-decoration:none;
+    color: black;
+    font-family: sans-serif;
+} 
+
+a:hover{
+    color: rgb(255, 255, 255);
+}
+
+h1{
+    font-family: sans-serif;
+    font-size:28px;
+}
+
+h2{
+   text-align:center;
+   font-size:30px;
+   font-family: sans-serif;
+   background-color: rgb(106, 180, 209);
+   border:3px solid white;
+}
+
+h4{
+   text-align:center;
+   font-size:12px;
+   font-family: sans-serif;
+   color:rgb(255, 0, 0);
+}
+
+.grosser-link{
+    font-size:30px;
+    font-family: sans-serif;
+}
+
+td{
+    font-size:20px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    width: 15%;
+    
+
+    font-size:20px;
+    color: black ;
+    font-family: sans-serif;
+    border: 1px solid #ccc;
+    padding: 20px;
+    padding-bottom:53px;
+    background-color: rgb(106, 180, 209);
+    width: 100%;            /* optional: feste Breite */
+    gap:20px;
+}
+
+input {
+  width: 300px;   
+  height: 40px;   
+  padding: 5px;   
+  font-size: 16px; 
+  font-family: sans-serif;
+}
+
+/*###################################################################################################################################*/
+
+/*KOPF*/
+
+/*###################################################################################################################################*/
+
+
+
+
+
+
+
+.logoimg{
+    height:50px;
+    width:50px;                                                 
+}
+
+.kopfzeile{
+    display:flex;
+    height:100px;
+    width:100%;
+    background-color: rgb(106, 180, 209);
+    align-items: center;
+    justify-content: center;
+}
+
+.logo{
+    display:flex;
+    height:100% ;
+    width:10%;
+    align-items:center ;
+    justify-content:center;
+}
+
+.title{
+    display:flex;
+    background-color: rgb(106, 180, 209);
+    height:100%;
+    width:30%; 
+    align-items:center;
+    padding-left:20px; 
+}
+
+.navbar{
+    display:flex;
+    background-color: rgb(106, 180, 209);
+    height:100%;
+    width:60%;
+    align-items:center;
+    justify-content:space-evenly; 
+}
+
+.titelname{
+    height:auto;
+    width:auto; 
+    
+}
+
+
+
+.navigation{
+    display:flex;
+    width:100%;
+    justify-content:space-evenly; 
+    align-items: center;
+
+}
+
+.logo,
+.title,
+.navbar {
+    border: 3px solid white;  
+    box-sizing: border-box;    
+}
+
+.UeberUns{   
+    width:15%;
+    height:30%;                   /*Hier muss noch ETWAS eingefuegt werden */                        
+    
+}
+
+.Galerie{                             /*Hier muss noch ETWAS eingefuegt werden */                        
+    width:15%;
+    height:30%;     
+}
+
+.Kontakt{
+                                        /*Hier muss noch ETWAS eingefuegt werden */                        
+    width:15%;
+    height:30%;     
+}
+
+.logo img{
+    width:90px;
+    height:80px;
+}
+
+/*###################################################################################################################################*/
+
+/*STARTSEITENBILD*/
+
+/*###################################################################################################################################*/
+
+.bildunternavbar img {
+    max-width: 100%; 
+    height: auto;    
+    display: block;  
+    border: 3px solid white;   
+    box-sizing: border-box;
+}
+
+/*###################################################################################################################################*/
+
+/*MITTELTEIL*/
+
+/*###################################################################################################################################*/
+
+.middle{
+    display:flex;
+    width:100%;
+    height:auto;
+
+}
+
+.text{
+    padding-left:20px ;
+    padding-right:20px;
+    padding-bottom:20px;
+    padding-top:20px;
+    height:auto;
+    width:85%;                              /*Hier muss noch ETWAS eingefuegt werden */                        
+    background-color: rgb(106, 180, 209);
+    border: 3px solid white;   
+    box-sizing: border-box;
+}
+
+.deko{
+    display:flex;
+    height:auto;
+    width:15%;                              /*Hier muss noch ETWAS eingefuegt werden */                        
+    background-color: rgb(106, 180, 209);
+    border: 3px solid white;
+    align-items: center;
+    justify-content:center;
+}
+
+.deko1{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    height:50px;
+    width:50px;                              /*Hier muss noch ETWAS eingefuegt werden */                        
+}
+
+.bottom{
+    display:flex;
+    flex-direction:row;
+    width:100%;
+    height:auto;
+    background-color: rgb(106, 180, 209);
+    align-items:center;
+    justify-content:center;
+}
+
+.deko2{
+    display:flex;
+    width:15%;
+    height:400px;
+    background-color: rgb(106, 180, 209);
+    border: 3px solid white;
+    align-items:center;
+    justify-content:center;
+    
+}
+
+.tabellenplatz{
+    display:flex;
+    width:100%;
+    height:400px;
+    background-color: rgb(106, 180, 209);
+    border: 3px solid white;
+    align-items:center;
+    justify-content:center;
+}
+
+.inhalt{
+height:80%;
+width:80%;
+margin: 32px 0;
+box-sizing:border-box ;
+overflow:visible;
+border-radius: 5px 5px 0 0;
+font-family: sans-serif;
+border-collapse:collapse;
+border-color: black;
+}
+
+table.inhalt thead tr{
+    background-color:rgb(43, 98, 119);
+    
+}
+
+table.inhalt tbody tr{
+    border-bottom: 1px solid rgb(43, 98, 119);
+}
+
+table.inhalt tbody tr:last-of-type{
+    border-bottom: 2px solid rgb(43,98,119);
+}
+
+.inhalt th:first-child,
+.inhalt td:first-child {
+    text-align: left; 
+    padding-left: 10px;
+}
+
+.inhalt th:not(:first-child),
+.inhalt td:not(:first-child) {
+    text-align: center;
+    vertical-align: middle;
+}
+
+
+
+
+/*###################################################################################################################################*/
+
+/*SPENDEPLATZ*/
+
+/*###################################################################################################################################*/
+
+.spendebuttonplatz{
+    display:flex;
+    width:100%;
+    height:150px;
+    background-color: rgb(106, 180, 209);
+    border: 3px solid white;
+    align-items:center;
+    justify-content:center;
+    
+}
+
+.backbutton{
+    font-size:20px;
+    color: black ;
+    font-family: sans-serif;
+}
+
+.knopf{
+    display:flex;
+    width:150px;
+    height:50px;
+    align-items:center;
+    justify-content:center;
+    background-color: rgb(106, 180, 209);
+    border: 3px solid rgb(11, 97, 138);
+    transition: transform 0.2s; 
+    font-size:20px;
+}
+
+.knopf:hover {
+    transform: scale(1.1); /* vergrößert die Box um 20% */
+}
+
+.zurueckknopfplatz{
+display:flex;
+    width:100%;
+    height:150px;
+    background-color: rgb(106, 180, 209);
+    align-items:center;
+    justify-content:center;
+}
+
+.zurueck-knopf{
+
+    width:200px;
+    height:100px;
+    align-items:center;
+    justify-content:center;
+    font-size:20px;
+     border: 3px solid rgb(11, 97, 138);
+   
+}
+
+
+
+
+
+
+
+/*###################################################################################################################################*/
+
+/*FOOTER*/
+
+/*###################################################################################################################################*/
+
+.footer {
+    display: flex;
+    width: 100%;
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: rgb(43, 98, 119);
+    border: 3px solid white;
+}
+
+/*###################################################################################################################################*/
+
+/*Responsives Designe*/
+
+/*###################################################################################################################################*/
+
+@media (max-width: 891px) {
+    p {
+        font-size: 17px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    a {
+        font-size: 20px;
+    }
+
+    .kopfzeile {
+        flex-direction: column;
+        height: auto;
+        gap: 15px;
+        padding-top: 20px;
+        padding-bottom: 10px;
+    }
+
+    .logo,
+    .title,
+    .navbar {
+        width: 100%;
+        border: none;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .navbar {
+        margin-bottom: 10px;
+    }
+
+    .text {
+        width: 100%;
+        text-align: center;
+    }
+
+    .middle {
+        flex-direction: column;
+        text-align: center;
+        gap: 0px;
+
+    }
+
+    .deko {
+        width: 100%;
+        text-align: center;
+        text-align: center;
+        height: 100px;
+        border: none;
+    }
+
+    .deko1 img {
+        width: 100%;
+        height: auto;
+    }
+
+    .deko2 {
+        display: none;
+
+    }
+
+    .bottom {
+        gap: 10px;
+        border: 3px solid white;
+    }
+
+    .tabellenplatz {
+        border: none;
+        width: 100%;
+    }
+
+    .inhalt td,
+    .inhalt th {
+        font-size: 15px;
+        padding: 5px 10px;
+    }
+
+}
+
+@media (max-width: 1200px) {
+
+    .deko1 img {
+        width: 110px;
+    }
+}
+
+
+
+
+

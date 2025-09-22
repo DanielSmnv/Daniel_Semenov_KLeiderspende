@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Danke für Ihre Spende!</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background-color: #f0f8ff; }
+    .card {
+      border: 8px solid rgb(106,180,209);
+      max-width: 700px;
+      margin: 30px auto;
+      padding: 20px;
+      font-size: 1.1rem;
+      font-family:sans-serif;
+    }
+
+     @media (max-width: 450px) {
+    .card {
+     font-size: 16px;   /* größerer Text auf Smartphones */
+      padding: 20px;     /* etwas mehr Luft */
+    }
+
+    .btn {
+      font-size: 15px;   /* Button größer */
+      padding: 10px
+    }
+  }
+
+  /* Tablets (iPad Hochformat usw.) */
+  @media (min-width: 577px) and (max-width: 991px) {
+    .card {
+      font-size: 1.2rem;   /* mittelgroß */
+    }
+    
+
+    .btn {
+      font-size: 1.1rem;
+    }
+  }
+  </style>
+
+</head>
+
+<body>
+  <div class="card shadow">
+    <h2 class="text-center mb-4">Vielen Dank für Ihre Spende!!!</h2>
+    <p>Hier ist Ihre Zusammenfassung:</p>
+    <ul id="spendenZusammenfassung"></ul>
+    <a href="index.html" class="btn btn-primary mt-3">Zurück zur Startseite</a>
+  </div>
+
+  
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const daten = JSON.parse(localStorage.getItem("spendenDaten"));
+      const liste = document.getElementById("spendenZusammenfassung");
+
+      if (daten) {
+        liste.innerHTML = `
+          <li><strong>Anrede:</strong> ${daten.anrede}</li>
+          <li><strong>Name:</strong> ${daten.vorname} ${daten.nachname}</li>
+          <li><strong>Spendenarten:</strong> ${daten.spendenarten.join(", ")}</li>
+          <li><strong>Spendeziel:</strong> ${daten.spendeland}</li>
+          <li><strong>Abgabeart:</strong> ${daten.abgabe}</li>
+          ${daten.abgabe === "Abholung" ? `                                                
+            <li><strong>Strasse:</strong> ${daten.strasse} ${daten.hausnummer}</li>
+            <li><strong>Ort:</strong> ${daten.ort}</li>
+          ` : ""}
+        `;
+      }
+    });
+  </script>
+</body>
+</html>
