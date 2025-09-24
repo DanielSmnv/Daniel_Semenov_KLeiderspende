@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const spendenKnopf = document.getElementById("spendenKnopf");
   const form = document.getElementById("spendenForm");
 
-  // Fehlermeldungen
+  
   const vornameError = document.getElementById('vorname-error');
   const nachnameError = document.getElementById('nachname-error');
   const spendenartError = document.getElementById('spendenart-error');
@@ -38,7 +38,7 @@ document.addEventListener("DOMContentLoaded", () => {
       isValid = false;
     } else vornameError.style.display = "none";
 
-    // Nachname
+    
     if (!form.nachname.value.trim()) {
       nachnameError.textContent = "Bitte geben Sie Ihren Nachnamen ein.";
       nachnameError.style.display = "block";
@@ -46,7 +46,7 @@ document.addEventListener("DOMContentLoaded", () => {
       isValid = false;
     } else nachnameError.style.display = "none";
 
-    // Spendenart
+    
     const spendenChecks = form.querySelectorAll('input[type="checkbox"]');
     if (!Array.from(spendenChecks).some(chk => chk.checked)) {
       spendenartError.textContent = "Bitte mindestens eine Spendenart auswählen.";
@@ -55,7 +55,7 @@ document.addEventListener("DOMContentLoaded", () => {
       isValid = false;
     } else spendenartError.style.display = "none";
 
-    // Wunschort
+    
     if (!form.spendeland.value) {
       spendelandError.textContent = "Bitte wählen Sie einen Wunschort aus.";
       spendelandError.style.display = "block";
@@ -63,7 +63,7 @@ document.addEventListener("DOMContentLoaded", () => {
       isValid = false;
     } else spendelandError.style.display = "none";
 
-    // Abgabe
+   
     if (!abholungRadio.checked && !geschaeftsstelleRadio.checked) {
       abgabeError.textContent = "Bitte wählen Sie eine Abgabeoption.";
       abgabeError.style.display = "block";
@@ -71,8 +71,8 @@ document.addEventListener("DOMContentLoaded", () => {
       isValid = false;
     } else abgabeError.style.display = "none";
 
-   // Anschrift prüfen nur bei Abholung
-if (abholungRadio.checked) {
+   
+  if (abholungRadio.checked) {
   const strasseInput = document.querySelector('[name="strasse"]');
   const hausnummerInput = document.querySelector('[name="hausnummer"]');
   const plzInput = document.querySelector('[name="plz"]');
