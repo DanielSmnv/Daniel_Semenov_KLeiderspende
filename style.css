@@ -69,7 +69,7 @@ form{
     padding: 20px;
     padding-bottom:53px;
     background-color: rgb(106, 180, 209);
-    width: 100%;            /* optional: feste Breite */
+    width: 100%;            
     gap:20px;
 }
 
@@ -158,17 +158,17 @@ input {
 
 .UeberUns{   
     width:15%;
-    height:30%;                   /*Hier muss noch ETWAS eingefuegt werden */                        
+    height:30%;                                         
     
 }
 
-.Galerie{                             /*Hier muss noch ETWAS eingefuegt werden */                        
+.Galerie{                                                  
     width:15%;
     height:30%;     
 }
 
 .Kontakt{
-                                        /*Hier muss noch ETWAS eingefuegt werden */                        
+                                                            
     width:15%;
     height:30%;     
 }
@@ -211,7 +211,7 @@ input {
     padding-bottom:20px;
     padding-top:20px;
     height:auto;
-    width:85%;                              /*Hier muss noch ETWAS eingefuegt werden */                        
+    width:85%;                                                    
     background-color: rgb(106, 180, 209);
     border: 3px solid white;   
     box-sizing: border-box;
@@ -220,7 +220,7 @@ input {
 .deko{
     display:flex;
     height:auto;
-    width:15%;                              /*Hier muss noch ETWAS eingefuegt werden */                        
+    width:15%;                                                    
     background-color: rgb(106, 180, 209);
     border: 3px solid white;
     align-items: center;
@@ -232,7 +232,7 @@ input {
     align-items:center;
     justify-content:center;
     height:50px;
-    width:50px;                              /*Hier muss noch ETWAS eingefuegt werden */                        
+    width:50px;                                                   
 }
 
 .bottom{
@@ -342,7 +342,7 @@ table.inhalt tbody tr:last-of-type{
 }
 
 .knopf:hover {
-    transform: scale(1.1); /* vergrößert die Box um 20% */
+    transform: scale(1.1); 
 }
 
 .zurueckknopfplatz{

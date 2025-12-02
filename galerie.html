@@ -20,11 +20,11 @@
     margin: 20px 0;
   }
 
-  /* Grid für die Galerie */
+
   .gallery {
     display: grid;
-    grid-template-columns: repeat(2, 1fr); /* 2 Spalten */
-    grid-auto-rows: 200px; /* Basis-Höhe für normale Bilder */
+    grid-template-columns: repeat(2, 1fr); 
+    grid-auto-rows: 200px; 
     gap: 10px;
     min-height: calc(100vh - 140px);
     padding: 10px;
@@ -38,13 +38,13 @@
     transition: transform 0.2s;
   }
 
-  /* Desktop/Tablet Höhen */
+ 
   .double {
-    grid-row: span 2; /* Bilder 1,2,4,6 doppelt hoch */
+    grid-row: span 2; 
   }
 
   .quad {
-    grid-row: span 4; /* Bilder 3,5 vierfach hoch */
+    grid-row: span 4; 
   }
 
   .gallery img:hover {
@@ -62,7 +62,6 @@
     font-size: 0.9rem;
   }
 
-  /* Responsive Anpassungen */
   @media (max-width: 1200px) {
     .gallery {
       grid-auto-rows: 180px;
@@ -77,10 +76,10 @@
 
   @media (max-width: 768px) {
     .gallery {
-      grid-template-columns: 1fr; /* 1 Spalte */
-      grid-auto-rows: 150px;      /* Basis-Höhe für Handys */
+      grid-template-columns: 1fr; 
+      grid-auto-rows: 150px;      
     }
-    /* Auf Handy nur Bild 3 und 5 doppelt hoch */
+    
     .gallery img.double {
       grid-row: span 1;
     }
